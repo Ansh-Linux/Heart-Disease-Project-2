@@ -1,0 +1,30 @@
+So, I am thinking that we start by data processing.
+
+I consider all the parameters and the n understand what the data tells. Like the threshold ages for increased chances for heart diseases and similarly with the other parameter.
+
+Then I was thinking that we consider a few different models and then test them with different combinations fo preprocessing models and then let the model understand which of the parameter get more weight and which gets less using GSCV.
+
+Then using metrics I understand what the model thinks and then I tell it what is more important false negatives. Preventing flase negatives is all we care about.
+A patient with a heart disease should always be diagnosed correctly.
+
+AI's understanding of my approach.
+1. Understand the problem
+      ↓
+2. Explore and understand the data
+      ↓
+3. Clean and preprocess
+      ↓
+4. Compare multiple models
+      ↓
+5. Tune preprocessing and hyperparameters
+      ↓
+6. Evaluate using metrics that reflect medical priorities
+      ↓
+7. Analyze why the best model performed best
+      ↓
+8. Explain the final model and its limitations
+
+
+First Part:- EDA
+So, I couldnt understand the data with the help of my current amount of knowledge of data analytics and data visualizaton. So I used chatgpt only for the help in EDA for AGE.
+It told me that I can use the boxplot and historgram and actually intially just really understand which age groups get most amount of postives.
